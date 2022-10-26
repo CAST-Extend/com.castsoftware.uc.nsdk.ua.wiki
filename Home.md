@@ -105,16 +105,90 @@ Dashboard results
 
 <a name="objects"></a>
 ## List of custom objects
-| ID          | Custom object type    | 
-| ------------|:----------------------|
-
+| ID      | Custom object type    | 
+| --------|:----------------------|
+| 2800004 | NSDK_NCLProgram |    
+| 2800005 | NSDK_NCLInstruction |    
+| 2800006 | NSDK_NCLFunction |    
+| 2800007 | NSDK_NCLSegment |    
+| 2800008 | NSDK_NCLSegmentField |    
+| 2800009 | NSDK_NCLFunctionColumn |    
+| 2800010 | NSDK_Report |    
+| 2800011 | NSDK_ReportBanner |    
+| 2800012 | NSDK_ReportColumn |    
+| 2800020 | NSDK_Screen |    
+| 2800021 | NSDK_ScreenEvents |    
+| 2800022 | NSDK_ScreenGroupBox |    
+| 2800023 | NSDK_ScreenPushbutton |    
+| 2800024 | NSDK_ScreenBitmap |    
+| 2800025 | NSDK_ScreenCheckbox |    
+| 2800026 | NSDK_ScreenListbox |    
+| 2800027 | NSDK_ScreenControl |    
+| 2800028 | NSDK_ScreenRadioButton |    
+| 2800029 | NSDK_ScreenEntryField |    
+| 2800030 | NSDK_ScreenComboBox |    
+| 2800031 | NSDK_ScreenComboCheckBox |    
+| 2800032 | NSDK_ScreenIcon |    
+| 2800033 | NSDK_ScreenMultiLineEntryField |    
+| 2800034 | NSDK_ScreenVerticalScrollBar |    
+| 2800035 | NSDK_ScreenHorizontalScrollBar |    
+| 2800040 | NSDK_GlobalVar |  
 
 <a name="rules"></a>
 ## List of quality rules
-| ID          | Quality Rule name                                                                                       | 
-| ------------|:--------------------------------------------------------------------------------------------------------|
-
-
+| ID             | Quality Rule name                                                                                       | 
+| ---------------|:--------------------------------------------------------------------------------------------------------|
+| 7001000	 | NSDK: Avoid Functions with High Cyclomatic Complexity |    
+| 7001002	 | NSDK: Avoid Instructions with High Cyclomatic Complexity |    
+| 7001004	 | NSDK: Avoid Programs with High Cyclomatic Complexity |    
+| 7001006	 | NSDK: Avoid Screen Events with High Cyclomatic Complexity |    
+| 7001008	 | NSDK: Avoid missing default Case handling in Switch Construct in Functions |    
+| 7001010	 | NSDK: Avoid missing default Case handling in Switch Construct in Instructions |    
+| 7001012	 | NSDK: Avoid Functions with a high Fan-out |    
+| 7001014	 | NSDK: Avoid Functions with a high Fan-in |    
+| 7001016	 | NSDK: Avoid Instructions with a high Fan-out |    
+| 7001018	 | NSDK: Avoid Instructions with a high Fan-in |    
+| 7001020	 | NSDK: Group box should be GB_% |    
+| 7001022	 | NSDK: Entry Field should be EF_% |    
+| 7001024	 | NSDK: Static Text should be ST_% |    
+| 7001026	 | NSDK: Push Button should be PB_% |    
+| 7001028	 | NSDK: Horizontal scroll bar should be HSB_% |    
+| 7001030	 | NSDK: Vertical scroll bar should be VSB_% |    
+| 7001032	 | NSDK: Radio Button should be RB_% |    
+| 7001034	 | NSDK: Check box should be CK_% |    
+| 7001036	 | NSDK: List box should be LB_% |    
+| 7001038	 | NSDK: Combo box should be CB_% |    
+| 7001040	 | NSDK: Check box Combo should be CBE_% |    
+| 7001042	 | NSDK: Icon should be ICO_% |    
+| 7001044	 | NSDK: Multiline entry Field should be MLE_% |    
+| 7001046	 | NSDK: Bitmap should be BMP_% |    
+| 7001048	 | NSDK: Avoid undocumented Functions |    
+| 7001050	 | NSDK: Avoid Functions with a low comment/code ratio |    
+| 7001052	 | NSDK: Avoid undocumented Instructions |    
+| 7001054	 | NSDK: Avoid Instructions with a low comment/code ratio |    
+| 7001056	 | NSDK: Avoid undocumented Screens |    
+| 7001058	 | NSDK: Avoid Screens with a low comment/code ratio |    
+| 7001060	 | NSDK: Avoid undocumented Reports |    
+| 7001062	 | NSDK: Avoid Reports with a low comment/code ratio |    
+| 7001064	 | NSDK: Avoid undocumented Segments |    
+| 7001066	 | NSDK: Avoid Segments with a low comment/code ratio |    
+| 7001068	 | NSDK: Avoid unreferenced Functions |    
+| 7001070	 | NSDK: Avoid unreferenced Instructions |    
+| 7001072	 | NSDK: Avoid unreferenced Segments |    
+| 7001074	 | NSDK: Avoid unreferenced Segments Fields |    
+| 7001076	 | NSDK: Avoid unreferenced Screens |    
+| 7001078	 | NSDK: Avoid NCL Programs with more then 10 Functions or Instructions |    
+| 7001080	 | NSDK: Avoid NCL Segment with more then XX Fields |    
+| 7001082	 | NSDK: Avoid NCL Segment used in more then XX Programs |    
+| 7001084	 | NSDK: Size of a NSDK file containing a NCL Program cannot exceed 64Kb |    
+| 7001086	 | NSDK: Avoid NCL Functions using CALLH to call a  | NSDK screen |    
+| 7001088	 | NSDK: Avoid Functions with more then 250 Lines of Code |    
+| 7001090	 | NSDK: Avoid Instructions with more then 250 Lines of Code |    
+| 7001092	 | NSDK: Avoid Programs with more then 500 Lines of Code |    
+| 7001094	 | NSDK: Avoid code lines longer than 120 characters in Functions |    
+| 7001096	 | NSDK: Avoid code lines longer than 120 characters in Instructions |    
+| 7001098	 | NSDK: Avoid NCL Instructions using CALLH to call a  | NSDK screen |    
+| 7001100	 | NSDK: Size of a NSDK file containing a NCL Screen cannot exceed 64Kb |    
 
 <a name="KnownIssues"></a>
 # Known issues
