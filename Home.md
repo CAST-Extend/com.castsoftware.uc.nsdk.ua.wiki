@@ -83,9 +83,15 @@ The following file extension are managed :
 
 TODO : insert a table, with a description for each file extension...   
 
-Run the preprocessor manually.
-Deliver source code (from the PP output folder)  
+Run the preprocessor manually : 
+Go to pre-processor subfolder (or copy that folders structure in a temp folder).
+copy original source code in pre-processor\input folder
+run go.bat
+check log as well as pre-processor\output folder content
+ 
+Deliver source code (from pre-processor\output folder)  
 Create an Analysis Unit with language 'NSDK'.  
+
 
 <a name="Analysis"></a>
 ## Analysis processing
@@ -101,14 +107,20 @@ As for any analysis, the following checks must be performed in order to ensure c
 **Preprocessor log**       
 **Universal Analyzer log**     
 
+* Check the object inventory    
+Using CAST-MS `View Analysis Unit content` feature, check that NDSK Program and other custom object types have been created and the number of ech type match the expectations.   
+
+TODO : insert AU_content screen-shot from test env.   
 
 <a name="expect"></a>
 # What results can you expect?
 
 Enlighten Graphical View
-TODO : paset a screen-shot of a GV   
+TODO : paste a screen-shot of a GV   
 
 Dashboard results
+Custom rules should have been enabled (provided the scope is not zero).   
+At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Segment, ... should have been enabled.   
 
 <a name="objects"></a>
 ## List of custom objects
