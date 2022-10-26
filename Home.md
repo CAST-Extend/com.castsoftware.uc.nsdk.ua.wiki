@@ -1,1 +1,148 @@
 Welcome to the com.castsoftware.uc.nsdk.ua wiki!
+
+>Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production.        
+The extension is published under GNU LGPL v3 open source license
+
+# Table of content
+- [Introduction](#introduction)
+- [In what situation should you install this extension?](#situation)
+- [CAST AIP versions compatibility](#AIPcompatibility)
+- [Supported DBMS servers](#SupportedDBMS)
+- [Supported NS-DK versions](#SupportedNSL)
+- [Configuration instructions](#Configuration)
+- [Operation instructions](#Operation)
+   - [Source preparation and analysis configuration instructions](#preparation)
+   - [Analysis processing](#Analysis)
+   - [Checks to be performed upon analysis](#Checks)
+- [What results can you expect?](#expect)
+   - [List of object types](#objects)
+   - [List of quality rules](#rules)
+- [Known issues](#KnownIssues)
+- [Limitations and potential enhancements](#Limitations)
+- [Release Notes](#RNs)
+
+<a name="introduction"></a>
+# Introduction 
+This extension provides all tools (extractor, processor, UA Profile, UI configuration and custom quality model) for **Nat System's language NS-DK**.   
+
+
+<a name="situation"></a>
+# In what situation should you install this extension?    
+* When your application uses **NCL (**N**at System’s **C**ommand **L**anguage)** and built by **NS-DK** IDE.       
+  
+
+<a name="AIPcompatibility"></a>
+# CAST AIP versions compatibility
+
+Releases 1.0 to 1.1 are compatible with **AIP versions 6.0.0 to 6.3.x**    
+They are **_not compatible_** with AIP versions 6.4.0 and above.    
+Release 1.2.0 and above are compatible with **all AIP versions from 8.3.3** and above.    
+
+<a name="SupportedDBMS"></a>
+# Supported DBMS servers
+
+CSS 3.0 and 4.0.   
+
+<a name="SupportedNSL"></a>
+# Supported NS-DK versions
+| NS-DK Version              | Supported   | Comment             |
+| -------------------------- | ----------- |  ------------------ |
+| NS-DK 11.0                 | Not tested  |                     |
+| NS-DK 10.0                 | Not tested  |                     |
+| NS-DK 8.0                  | Not tested  |                     |
+| NS-DK 7.00                 | Yes         |                     |
+| NS-DK 6.00                 | Yes         |                     |
+| NS-DK 5.2.1 (5.0 SP2)      | Yes         |                     |
+| NS-DK 3.02                 | Yes         |                     |
+| NS-DK 1.60                 | Yes         |                     |
+| NS-DK 1.53                 | Yes         |                     |
+
+<a name="Configuration"></a>
+# Configuration instructions
+
+no configuration required   
+
+<a name="Operation"></a>
+# Operation instructions
+
+**Manage** the extension (ServMan) or **INCLUDE** the extension (AIP Console)     
+
+The extension to download from **Download Manager** is the following:    
+COPY IMAGE2
+
+The extension to manage in **Server Manager** is the following:    
+COPY IMAGE1
+
+<a name="preparation"></a>
+## Source preparation and analysis configuration instructions
+
+Run the preprocessor manually.
+Deliver source code.
+Create an Analysis Unit with language 'NSDK'.
+
+<a name="Analysis"></a>
+## Analysis processing
+
+Normal process 
+
+
+<a name="Checks"></a>
+## Checks to be performed upon analysis
+
+As for any analysis, the following checks must be performed in order to ensure correct results:       
+* Check the logs described below:  
+**Preprocessor log**       
+**Universal Analyzer log**     
+
+
+<a name="expect"></a>
+# What results can you expect?
+
+Enlighten Graphical View
+TODO : paset a screen-shot of a GV   
+
+Dashboard results
+
+<a name="objects"></a>
+## List of custom objects
+| ID          | Custom object type    | 
+| ------------|:----------------------|
+
+
+<a name="rules"></a>
+## List of quality rules
+| ID          | Quality Rule name                                                                                       | 
+| ------------|:--------------------------------------------------------------------------------------------------------|
+
+
+
+<a name="KnownIssues"></a>
+# Known issues
+
+- none
+
+<a name="Limitations"></a>
+# Limitations and potential enhancements
+
+- limited quality model:  51 custom rules, including 14 for naming conventions
+- limited link detection : using legacy UA profile, this extension does not detect dynamic calls. For a shaper detection, switch to Natsystem Analyzer (coveraging NS-DK and NatStar technologies). The later is not yet available on AIP above 7.0.22.   
+
+<a name="RNs"></a>
+## Release Notes
+
+## Version 1.0 Release Notes
+* First release in 2008 for AIP 6.1.0 - Oracle
+
+## Version 1.1 Release Notes
+* Private release in 2008 for AIP 6.1.0 - Oracle
+
+## Version 1.2.0 Release Notes
+* Repackaging of V1.1 above as Nuget extension
+* Migration to CSS
+* Migration of Metamodel to AIP 6.4.0+, with UAOject and UAProject categories.
+* Migration of Installscripts to AIP 8.3.x
+* First Public release, AIP 8.3.3+, CSS
+
+
+
+   
