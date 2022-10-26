@@ -187,7 +187,7 @@ Dashboard results
 | 7001092	 | NSDK: Avoid Programs with more then 500 Lines of Code |    
 | 7001094	 | NSDK: Avoid code lines longer than 120 characters in Functions |    
 | 7001096	 | NSDK: Avoid code lines longer than 120 characters in Instructions |    
-| 7001098	 | NSDK: Avoid NCL Instructions using CALLH to call a  | NSDK screen |    
+| 7001098	 | NSDK: Avoid NCL Instructions using CALLH to call a NSDK screen |    
 | 7001100	 | NSDK: Size of a NSDK file containing a NCL Screen cannot exceed 64Kb |    
 
 <a name="KnownIssues"></a>
