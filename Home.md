@@ -76,9 +76,16 @@ COPY IMAGE1
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
 
+Source code delivery instructions:   
+
+The following file extension are managed : 
+"*.ncl;*.rep;*.var;*.screen"
+
+TODO : insert a table, with a description for each file extension...   
+
 Run the preprocessor manually.
-Deliver source code.
-Create an Analysis Unit with language 'NSDK'.
+Deliver source code (from the PP output folder)  
+Create an Analysis Unit with language 'NSDK'.  
 
 <a name="Analysis"></a>
 ## Analysis processing
