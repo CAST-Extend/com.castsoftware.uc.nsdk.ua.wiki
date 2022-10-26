@@ -198,8 +198,10 @@ Dashboard results
 <a name="Limitations"></a>
 # Limitations and potential enhancements
 
-- limited quality model:  51 custom rules, including 14 for naming conventions
-- limited link detection : using legacy UA profile, this extension does not detect dynamic calls. For a shaper detection, switch to Natsystem Analyzer (coveraging NS-DK and NatStar technologies). The later is not yet available on AIP above 7.0.22.   
+- Preprocessor need Perl runtime env installation.   
+- Preprocessr is not automated.    
+- limited quality model:  51 custom rules, including 14 for naming conventions.
+- limited link detection : using legacy UA profile, this extension does not detect dynamic calls. For a sharper detection, switch to Nat System Analyzers (coveraging NS-DK and NatStar technologies). Unfortunatelly, this extension is not yet available on AIP above 7.0.22.   
 
 <a name="RNs"></a>
 ## Release Notes
@@ -208,14 +210,15 @@ Dashboard results
 * First release in 2008 for AIP 6.1.0 - Oracle
 
 ## Version 1.1 Release Notes
-* Private release in 2008 for AIP 6.1.0 - Oracle
+* Private release in 2009 for AIP 6.3.0 - Oracle
 
 ## Version 1.2.0 Release Notes
 * Repackaging of V1.1 above as Nuget extension
 * Migration to CSS
 * Migration of Metamodel to AIP 6.4.0+, with UAOject and UAProject categories.
-* Migration of Installscripts to AIP 8.3.x
-* First Public release, AIP 8.3.3+, CSS
+* Migration of InstallScripts to AIP 8.3.x
+* Minimal tests
+* First Public release, for AIP 8.3.3+, CSS
 
 
 
