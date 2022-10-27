@@ -76,18 +76,27 @@ COPY IMAGE1
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
 
-Source code delivery instructions:   
+### Source code delivery instructions    
 
-The following file extension are managed : 
-"*.ncl;*.rep;*.var;*.screen"
+Provide the following source files with ASCII or UTF-8 encoding:  
 
-TODO : insert a table, with a description for each file extension...   
+|Source Code Type   | Required Extension |  Mandatory/Optional | Comments      |
+| ----------------- | ------------------ |  ------------------ | ------------- |
+| Nat System’s Command Language  | *.ncl   | Mandatory     | Can contain Function, Segment, Constant,...  |
+| NS-DK Report                   | *.rep   | Mandatory     | Reports layout definition      | 
+| NS-DK Variables                | *.var   | Mandatory     |                                | 
+| NS-DK Screen                   | *.screen   | Optional   | Screen layout and code         | 
+| Other source files             | any other extension     | Optional   | Ignored           | 
 
+
+### Source code preparation instructions
+ 
 Run the preprocessor manually : 
-Go to pre-processor subfolder (or copy that folders structure in a temp folder).
-copy original source code in pre-processor\input folder
-run go.bat
-check log as well as pre-processor\output folder content
+Ensure Perl runtime is accessible in the PATH, if not install it from XXXX.   
+Go to pre-processor subfolder (or copy that folders structure in a temp folder).   
+copy original source code in pre-processor\input folder   
+run go.bat   
+check log as well as pre-processor\output folder content   
  
 Deliver source code (from pre-processor\output folder)  
 Create an Analysis Unit with language 'NSDK'.  
