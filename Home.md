@@ -92,7 +92,7 @@ Provide the following source files with ASCII or UTF-8 encoding:
 ### Source code preparation instructions
  
 Run the preprocessor manually : 
-Ensure Perl runtime is accessible in the PATH, if not install it from XXXX.   
+Ensure Perl runtime is accessible in the PATH, if not install it from [ActiveState web site](https://www.activestate.com/products/perl/).   
 Go to pre-processor subfolder (or copy that folders structure in a temp folder).   
 copy original source code in pre-processor\input folder   
 run go.bat   
