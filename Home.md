@@ -250,6 +250,8 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 * First Public release, for AIP 8.3.3+, CSS
 * IMPORTANT NOTICE : this release does not install correctly the quality model. A fix is a Work In Progress.   
 
+## Version 1.2.1 Release Notes
+* Still KO   
 
-
-   
+## Version 1.2.2 Release Notes
+* In Test...
