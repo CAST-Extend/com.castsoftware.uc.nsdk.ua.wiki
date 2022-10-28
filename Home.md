@@ -248,6 +248,7 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 * Migration of InstallScripts to AIP 8.3.x
 * Minimal tests
 * First Public release, for AIP 8.3.3+, CSS
+* IMPORTANT NOTICE : this release does not install correctly the quality model. A fix is a Work In Progress.   
 
 
 
