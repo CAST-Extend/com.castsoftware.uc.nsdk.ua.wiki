@@ -254,4 +254,8 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 * Still KO   
 
 ## Version 1.2.2 Release Notes
-* In Test...
+* Still KO . An Assessment model can be obtained with a manual Import from central followed by 3 alert fixes.   
+
+## Version 1.2.3 Release Notes
+* Add missing DETAIL procedure for "NSDK: Static Text should be ST_%"  
+* WIP - release comin soon...  
