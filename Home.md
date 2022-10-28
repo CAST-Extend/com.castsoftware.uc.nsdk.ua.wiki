@@ -230,7 +230,8 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 - Preprocessr is not automated.    
 - limited quality model:  51 custom rules, including 14 for naming conventions.
 - limited link detection : using legacy UA profile, this extension does not detect dynamic calls. For a sharper detection, switch to Nat System Analyzers (coveraging NS-DK and NatStar technologies). Unfortunatelly, this extension is not yet available on AIP above 7.0.22.   
-- Add Technical Size metrics, for each object type (like in the Nat System Analyzers extension). It would be computed and displayed in Health Dashboard.         
+- Add Technical Size metrics, for each object type (like in the Nat System Analyzers extension). It would be computed and displayed in Health Dashboard. 
+- Potential issue in Number of successfull checks for all 14 Naming convention rules: total is localSiteCountTotal="NSDK_SCREEN_TOTAL", while detail is on child objects...        
 
 <a name="RNs"></a>
 ## Release Notes
