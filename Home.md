@@ -67,11 +67,11 @@ no configuration required
 
 **Manage** the extension (ServMan) or **INCLUDE** the extension (AIP Console)     
 
-The extension to download from **Download Manager** is the following:    
-COPY IMAGE2
+The extension to download from **Extension Downloader** is the following:    
+![Extension Downloader](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/ExtDownloader.png)
 
 The extension to manage in **Server Manager** is the following:    
-COPY IMAGE1
+![Server Manager NS-DK](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/ServerManagerNS-DK.png)
 
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
