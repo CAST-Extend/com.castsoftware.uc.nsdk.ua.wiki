@@ -158,7 +158,7 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 | 2800030 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenComboBox.ICO" alt="NCL Screen ComboBox" width="32" height="32"> |  NSDK_ScreenComboBox |    
 | 2800031 |              |  NSDK_ScreenComboCheckBox |    
 | 2800032 |              |  NSDK_ScreenIcon |    
-| 2800033 |              |  NSDK_ScreenMultiLineEntryField |    
+| 2800033 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenMultiLineEntryField.ICO" alt="NCL Screen MultiLine EntryField" width="32" height="32"> |  NSDK_ScreenMultiLineEntryField |    
 | 2800034 |              |  NSDK_ScreenVerticalScrollBar |    
 | 2800035 |              |  NSDK_ScreenHorizontalScrollBar |    
 | 2800040 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_GlobalVar.ICO" alt="NCL Global Variable" width="32" height="32"> |  NSDK_GlobalVar |  
