@@ -133,34 +133,35 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 
 <a name="objects"></a>
 ## List of custom objects
-| ID      | Custom object type    | 
-| --------|:----------------------|
-| 2800004 | NSDK_NCLProgram |    
-| 2800005 | NSDK_NCLInstruction |    
-| 2800006 | NSDK_NCLFunction |    
-| 2800007 | NSDK_NCLSegment |    
-| 2800008 | NSDK_NCLSegmentField |    
-| 2800009 | NSDK_NCLFunctionColumn |    
-| 2800010 | NSDK_Report |    
-| 2800011 | NSDK_ReportBanner |    
-| 2800012 | NSDK_ReportColumn |    
-| 2800020 | NSDK_Screen |    
-| 2800021 | NSDK_ScreenEvents |    
-| 2800022 | NSDK_ScreenGroupBox |    
-| 2800023 | NSDK_ScreenPushbutton |    
-| 2800024 | NSDK_ScreenBitmap |    
-| 2800025 | NSDK_ScreenCheckbox |    
-| 2800026 | NSDK_ScreenListbox |    
-| 2800027 | NSDK_ScreenControl |    
-| 2800028 | NSDK_ScreenRadioButton |    
-| 2800029 | NSDK_ScreenEntryField |    
-| 2800030 | NSDK_ScreenComboBox |    
-| 2800031 | NSDK_ScreenComboCheckBox |    
-| 2800032 | NSDK_ScreenIcon |    
-| 2800033 | NSDK_ScreenMultiLineEntryField |    
-| 2800034 | NSDK_ScreenVerticalScrollBar |    
-| 2800035 | NSDK_ScreenHorizontalScrollBar |    
-| 2800040 | NSDK_GlobalVar |  
+
+| ID          | icon     | Custom object type    | 
+| ------------|:--------:|:----------------------|
+| 2800004 |              | NSDK_NCLProgram |    
+| 2800005 |              |  NSDK_NCLInstruction |    
+| 2800006 |              |  NSDK_NCLFunction |    
+| 2800007 |              |  NSDK_NCLSegment |    
+| 2800008 |              |  NSDK_NCLSegmentField |    
+| 2800009 |              |  NSDK_NCLFunctionColumn |    
+| 2800010 |              |  NSDK_Report |    
+| 2800011 |              |  NSDK_ReportBanner |    
+| 2800012 |              |  NSDK_ReportColumn |    
+| 2800020 |              |  NSDK_Screen |    
+| 2800021 |              |  NSDK_ScreenEvents |    
+| 2800022 |              |  NSDK_ScreenGroupBox |    
+| 2800023 |              |  NSDK_ScreenPushbutton |    
+| 2800024 |              |  NSDK_ScreenBitmap |    
+| 2800025 |              |  NSDK_ScreenCheckbox |    
+| 2800026 |              |  NSDK_ScreenListbox |    
+| 2800027 |              |  NSDK_ScreenControl |    
+| 2800028 |              |  NSDK_ScreenRadioButton |    
+| 2800029 |              |  NSDK_ScreenEntryField |    
+| 2800030 |              |  NSDK_ScreenComboBox |    
+| 2800031 |              |  NSDK_ScreenComboCheckBox |    
+| 2800032 |              |  NSDK_ScreenIcon |    
+| 2800033 |              |  NSDK_ScreenMultiLineEntryField |    
+| 2800034 |              |  NSDK_ScreenVerticalScrollBar |    
+| 2800035 |              |  NSDK_ScreenHorizontalScrollBar |    
+| 2800040 |              |  NSDK_GlobalVar |  
 
 <a name="rules"></a>
 ## List of quality rules
