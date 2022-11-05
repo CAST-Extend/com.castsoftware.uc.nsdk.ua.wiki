@@ -136,7 +136,7 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 
 | ID          | icon     | Custom object type    | 
 | ------------|:--------:|:----------------------|
-| 2800004 |              | NSDK_NCLProgram |    
+| 2800004 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_NCLProgram.ICO" alt="NCL Program" width="32" height="32">          | NSDK_NCLProgram |    
 | 2800005 |              |  NSDK_NCLInstruction |    
 | 2800006 |              |  NSDK_NCLFunction |    
 | 2800007 |              |  NSDK_NCLSegment |    
