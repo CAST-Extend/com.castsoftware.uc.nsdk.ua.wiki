@@ -137,20 +137,20 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 | ID          | icon     | Custom object type    | 
 | ------------|:--------:|:----------------------|
 | 2800004 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_NCLProgram.ICO" alt="NCL Program" width="32" height="32">          | NSDK_NCLProgram |    
-| 2800005 |              |  NSDK_NCLInstruction |    
-| 2800006 |              |  NSDK_NCLFunction |    
-| 2800007 |              |  NSDK_NCLSegment |    
-| 2800008 |              |  NSDK_NCLSegmentField |    
+| 2800005 |<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_NCLInstruction.ICO" alt="NCL Instruction" width="32" height="32"> |  NSDK_NCLInstruction |    
+| 2800006 |<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_NCLFunction.ICO" alt="NCL Function" width="32" height="32"> |  NSDK_NCLFunction |    
+| 2800007 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_NCLSegment.ICO" alt="NCL Segment" width="32" height="32"> |  NSDK_NCLSegment |    
+| 2800008 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_NCLSegmentField.ICO" alt="NCL Segment Field" width="32" height="32"> |  NSDK_NCLSegmentField |    
 | 2800009 |              |  NSDK_NCLFunctionColumn |    
-| 2800010 |              |  NSDK_Report |    
-| 2800011 |              |  NSDK_ReportBanner |    
-| 2800012 |              |  NSDK_ReportColumn |    
-| 2800020 |              |  NSDK_Screen |    
-| 2800021 |              |  NSDK_ScreenEvents |    
+| 2800010 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_Report.ICO" alt="NCL Report" width="32" height="32"> |  NSDK_Report |    
+| 2800011 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ReportBanner.ICO" alt="NCL Report Banner" width="32" height="32"> |  NSDK_ReportBanner |    
+| 2800012 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ReportBanner.ICO" alt="NCL Report Column" width="32" height="32"> |  NSDK_ReportColumn |    
+| 2800020 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_Screen.ICO" alt="NCL Screen" width="32" height="32"> |  NSDK_Screen |    
+| 2800021 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenEvents.ICO" alt="NCL Screen Events" width="32" height="32"> |  NSDK_ScreenEvents |    
 | 2800022 |              |  NSDK_ScreenGroupBox |    
 | 2800023 |              |  NSDK_ScreenPushbutton |    
 | 2800024 |              |  NSDK_ScreenBitmap |    
-| 2800025 |              |  NSDK_ScreenCheckbox |    
+| 2800025 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenCheckbox.ICO" alt="NCL Screen Checkbox" width="32" height="32"> |  NSDK_ScreenCheckbox |    
 | 2800026 |              |  NSDK_ScreenListbox |    
 | 2800027 |              |  NSDK_ScreenControl |    
 | 2800028 |              |  NSDK_ScreenRadioButton |    
@@ -161,7 +161,7 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 | 2800033 |              |  NSDK_ScreenMultiLineEntryField |    
 | 2800034 |              |  NSDK_ScreenVerticalScrollBar |    
 | 2800035 |              |  NSDK_ScreenHorizontalScrollBar |    
-| 2800040 |              |  NSDK_GlobalVar |  
+| 2800040 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_GlobalVar.ICO" alt="NCL Global Variable" width="32" height="32"> |  NSDK_GlobalVar |  
 
 <a name="rules"></a>
 ## List of quality rules
