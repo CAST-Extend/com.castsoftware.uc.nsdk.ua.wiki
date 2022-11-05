@@ -141,21 +141,21 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 | 2800006 |<img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_NCLFunction.ICO" alt="NCL Function" width="32" height="32"> |  NSDK_NCLFunction |    
 | 2800007 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_NCLSegment.ICO" alt="NCL Segment" width="32" height="32"> |  NSDK_NCLSegment |    
 | 2800008 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_NCLSegmentField.ICO" alt="NCL Segment Field" width="32" height="32"> |  NSDK_NCLSegmentField |    
-| 2800009 |              |  NSDK_NCLFunctionColumn |    
+| 2800009 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_NCLFunctionColumn.ICO" alt="NCL Function Column" width="32" height="32"> |  NSDK_NCLFunctionColumn |    
 | 2800010 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_Report.ICO" alt="NCL Report" width="32" height="32"> |  NSDK_Report |    
 | 2800011 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ReportBanner.ICO" alt="NCL Report Banner" width="32" height="32"> |  NSDK_ReportBanner |    
 | 2800012 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ReportBanner.ICO" alt="NCL Report Column" width="32" height="32"> |  NSDK_ReportColumn |    
 | 2800020 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_Screen.ICO" alt="NCL Screen" width="32" height="32"> |  NSDK_Screen |    
 | 2800021 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenEvents.ICO" alt="NCL Screen Events" width="32" height="32"> |  NSDK_ScreenEvents |    
-| 2800022 |              |  NSDK_ScreenGroupBox |    
-| 2800023 |              |  NSDK_ScreenPushbutton |    
+| 2800022 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenGroupBox.ICO" alt="NCL Screen GroupBox" width="32" height="32"> |  NSDK_ScreenGroupBox |    
+| 2800023 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenPushbutton.ICO" alt="NCL Screen Pushbutton" width="32" height="32"> |  NSDK_ScreenPushbutton |    
 | 2800024 |              |  NSDK_ScreenBitmap |    
 | 2800025 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenCheckbox.ICO" alt="NCL Screen Checkbox" width="32" height="32"> |  NSDK_ScreenCheckbox |    
 | 2800026 |              |  NSDK_ScreenListbox |    
-| 2800027 |              |  NSDK_ScreenControl |    
-| 2800028 |              |  NSDK_ScreenRadioButton |    
-| 2800029 |              |  NSDK_ScreenEntryField |    
-| 2800030 |              |  NSDK_ScreenComboBox |    
+| 2800027 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenControl.ICO" alt="NCL Screen Control" width="32" height="32"> |  NSDK_ScreenControl |    
+| 2800028 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenRadioButton.ICO" alt="NCL Screen RadioButton" width="32" height="32"> |  NSDK_ScreenRadioButton |    
+| 2800029 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenEntryField.ICO" alt="NCL Screen EntryField" width="32" height="32"> |  NSDK_ScreenEntryField |    
+| 2800030 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenComboBox.ICO" alt="NCL Screen ComboBox" width="32" height="32"> |  NSDK_ScreenComboBox |    
 | 2800031 |              |  NSDK_ScreenComboCheckBox |    
 | 2800032 |              |  NSDK_ScreenIcon |    
 | 2800033 |              |  NSDK_ScreenMultiLineEntryField |    
