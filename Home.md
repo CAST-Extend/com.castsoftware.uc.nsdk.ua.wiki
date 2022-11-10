@@ -9,6 +9,7 @@ The extension is published under GNU LGPL v3 open source license
 - [CAST AIP versions compatibility](#AIPcompatibility)
 - [Supported DBMS servers](#SupportedDBMS)
 - [Supported NS-DK versions](#SupportedNSL)
+- [Supported Use cases](#usecases)
 - [Configuration instructions](#Configuration)
 - [Operation instructions](#Operation)
    - [Source preparation and analysis configuration instructions](#preparation)
@@ -41,7 +42,11 @@ Release 1.2.0 and above are compatible with **all AIP versions from 8.3.3** and 
 <a name="SupportedDBMS"></a>
 # Supported DBMS servers
 
-CSS 3.0 and 4.0.   
+This extension is compatible with the following DBMS servers (hosting the Analysis Service):
+
+| CAST AIP release       | CSS3 and CSS4 | Oracle | Microsoft |
+| -----------------------|:-------------:|:------:|:--------: |
+| All supported releases |   ![Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/check.png)  |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)   |    ![Not Supported](https://github.com/CAST-Extend/com.castsoftware.uc.peoplesoft.security/blob/master/error.png)    | 
 
 <a name="SupportedNSL"></a>
 # Supported NS-DK versions
@@ -56,6 +61,19 @@ CSS 3.0 and 4.0.
 | NS-DK 3.02                 | Yes         |                     |
 | NS-DK 1.60                 | Yes         |                     |
 | NS-DK 1.53                 | Yes         |                     |
+
+<a name="usecases"></a>
+# Use cases
+
+This extension provides the following support:
+* **Knowledge Discovery** : a green tick indicates that Impact Analysis within Enlighten &and KB with Imaging are supported, as far as links accuracy permit
+* **Function Points (transactions)**: a green tick indicates that OMG Function Point counting and Transaction Risk Index are supported
+* **Sizing**: a green tick indicates that the quality model can measure technical sizes
+* **Quality**: a green tick indicates that a minimum set of Quality Rules exists
+
+| Knowledge Discovery | FP count  | Sizing | Quality |
+|:-------------------:|:---------:|:------:|:-------:|
+| ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/error.png) | ![](https://github.com/CAST-Extend/resourceALT/blob/master/check.png)| 
 
 <a name="Configuration"></a>
 # Configuration instructions
