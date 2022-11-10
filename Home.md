@@ -169,7 +169,7 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 | 2800023 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenPushbutton.ICO" alt="NCL Screen Pushbutton" width="32" height="32"> |  NSDK_ScreenPushbutton |    
 | 2800024 |              |  NSDK_ScreenBitmap |    
 | 2800025 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenCheckbox.ICO" alt="NCL Screen Checkbox" width="32" height="32"> |  NSDK_ScreenCheckbox |    
-| 2800026 |              |  NSDK_ScreenListbox |    
+| 2800026 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenListbox.ICO" alt="NCL Screen Listbox" width="32" height="32"> |  NSDK_ScreenListbox |    
 | 2800027 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenControl.ICO" alt="NCL Screen Control" width="32" height="32"> |  NSDK_ScreenControl |    
 | 2800028 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenRadioButton.ICO" alt="NCL Screen RadioButton" width="32" height="32"> |  NSDK_ScreenRadioButton |    
 | 2800029 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenEntryField.ICO" alt="NCL Screen EntryField" width="32" height="32"> |  NSDK_ScreenEntryField |    
