@@ -142,10 +142,10 @@ TODO : insert AU_content screen-shot from test env.
 <a name="expect"></a>
 # What results can you expect?
 
-Enlighten Graphical View
-TODO : paste a screen-shot of a GV   
+## Enlighten Graphical View   
+TODO : copy-paste a screen-shot of a Graphical View.   
 
-Dashboard results
+## Dashboard results
 Custom rules should have been enabled (provided the scope is not zero).   
 At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Segment, ... should have been enabled.   
 
@@ -174,7 +174,7 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 | 2800028 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenRadioButton.ICO" alt="NCL Screen RadioButton" width="32" height="32"> |  NSDK_ScreenRadioButton |    
 | 2800029 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenEntryField.ICO" alt="NCL Screen EntryField" width="32" height="32"> |  NSDK_ScreenEntryField |    
 | 2800030 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenComboBox.ICO" alt="NCL Screen ComboBox" width="32" height="32"> |  NSDK_ScreenComboBox |    
-| 2800031 |              |  NSDK_ScreenComboCheckBox |    
+| 2800031 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenComboCheckBox.ICO" alt="NCL Screen ComboCheckBox" width="32" height="32"> |  NSDK_ScreenComboCheckBox |    
 | 2800032 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenIcon.ICO" alt="NCL Screen Icon" width="32" height="32"> |  NSDK_ScreenIcon |    
 | 2800033 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenMultiLineEntryField.ICO" alt="NCL Screen MultiLine EntryField" width="32" height="32"> |  NSDK_ScreenMultiLineEntryField |    
 | 2800034 |              |  NSDK_ScreenVerticalScrollBar |    
