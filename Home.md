@@ -52,15 +52,18 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 # Supported NS-DK versions
 | NS-DK Version              | Supported   | Comment             |
 | -------------------------- | ----------- |  ------------------ |
-| NS-DK 11.0                 | Not tested  |                     |
-| NS-DK 10.0                 | Not tested  |                     |
-| NS-DK 8.0                  | Not tested  |                     |
+| NS-DK 11.0                 | Likely*     |                     |
+| NS-DK 10.0                 | Likely*     |                     |
+| NS-DK 8.0                  | Likely*     |                     |
 | NS-DK 7.00                 | Yes         |                     |
 | NS-DK 6.00                 | Yes         |                     |
 | NS-DK 5.2.1 (5.0 SP2)      | Yes         |                     |
 | NS-DK 3.02                 | Yes         |                     |
 | NS-DK 1.60                 | Yes         |                     |
 | NS-DK 1.53                 | Yes         |                     |
+
+*Likely: given the stability of NSL language, the new releases of NS-DK are likely supported for the current scope of the UC extension. Only new syntaxes won't be supported.
+
 
 <a name="usecases"></a>
 # Use cases
@@ -78,7 +81,8 @@ This extension provides the following support:
 <a name="Configuration"></a>
 # Configuration instructions
 
-no configuration required   
+none. This extension brings the UA Analyzer configuration required to analyse NSL source code.    
+
 
 <a name="Operation"></a>
 # Operation instructions
@@ -86,10 +90,10 @@ no configuration required
 **Manage** the extension (ServMan) or **INCLUDE** the extension (AIP Console)     
 
 The extension to download from **Extension Downloader** is the following:    
-![Extension Downloader](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/ExtDownloader.png)
+![Extension Downloader](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/ExtDownloader.png)  
 
 The extension to manage in **Server Manager** is the following:    
-![Server Manager NS-DK](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/ServerManagerNS-DK.png)
+![Server Manager NS-DK](https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/ServerManagerNS-DK.png)  
 
 <a name="preparation"></a>
 ## Source preparation and analysis configuration instructions
@@ -104,26 +108,29 @@ Provide the following source files with ASCII or UTF-8 encoding:
 | NS-DK Report                   | *.rep   | Mandatory     | Reports layout definition      | 
 | NS-DK Variables                | *.var   | Mandatory     |                                | 
 | NS-DK Screen                   | *.screen   | Optional   | Screen layout and code         | 
-| Other source files             | any other extension     | Optional   | Ignored           | 
+| Other source files             | any other extension| Optional | Ignored                  | 
 
 
 ### Source code preparation instructions
  
 Run the preprocessor manually : 
-Ensure Perl runtime is accessible in the PATH, if not install it from [ActiveState web site](https://www.activestate.com/products/perl/).   
-Go to pre-processor subfolder (or copy that folders structure in a temp folder).   
-copy original source code in pre-processor\input folder   
-run go.bat   
-check log as well as pre-processor\output folder content   
- 
-Deliver source code (from pre-processor\output folder)  
-Create an Analysis Unit with language 'NSDK'.  
+* Ensure Perl runtime is accessible in the PATH, if not install it from [ActiveState web site](https://www.activestate.com/products/perl/)   
+* Go to pre-processor subfolder (or copy that folders structure in a temp folder)   
+* copy original source code in pre-processor\input folder   
+* run go.bat   
+* check log as well as pre-processor\output folder content   
+
+Source code delivery and analysis configuration :
+* Deliver source code (from pre-processor\output folder)  
+* Create an Analysis Unit with language 'NSDK'
+
+<Copy screen-shot of CAST MS and/or Console>
 
 
 <a name="Analysis"></a>
 ## Analysis processing
 
-Normal process 
+Normal process : Run Analysis only or Take a snapshot 
 
 
 <a name="Checks"></a>
@@ -246,11 +253,13 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 # Limitations and potential enhancements
 
 - Preprocessor need Perl runtime env installation.   
-- Preprocessr is not automated.    
+- Preprocessor is not automated (no launch.bat in \preproc folder, nor preproc.exe executable).   
 - limited quality model:  51 custom rules, including 14 for naming conventions.
 - limited link detection : using legacy UA profile, this extension does not detect dynamic calls. For a sharper detection, switch to Nat System Analyzers (coveraging NS-DK and NatStar technologies). Unfortunatelly, this extension is not yet available on AIP above 7.0.22.   
 - Add Technical Size metrics, for each object type (like in the Nat System Analyzers extension). It would be computed and displayed in Health Dashboard. 
-- Potential issue in Number of successfull checks for all 14 Naming convention rules: total is localSiteCountTotal="NSDK_SCREEN_TOTAL", while detail is on child objects...See also email on this subsubject.           
+- Potential issue in Number of successfull checks for all 14 Naming convention rules: total is localSiteCountTotal="NSDK_SCREEN_TOTAL", while detail is on child objects...See also email on this subsubject.  
+- ID ranges not aligned : `<metaModel file_level="client" file_no="800">`, so [2800000-2800999], while quality model range is `[7001000-7001100]`, techno_filter being `2800000`.       
+- COST model (COST_ConfigData.xml) not installed by default. Additional work required in InstallScripts\CastStorageService\COST folder.   Review NSDKScope (7000000 AND 7000999 is not correct).   
 
 <a name="RNs"></a>
 ## Release Notes
@@ -263,11 +272,12 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 
 ## Version 1.2.0 Release Notes
 * Repackaging of V1.1 above as Nuget extension
+* First Public release, for AIP 8.3.3+, CSS
 * Migration to CSS
-* Migration of Metamodel to AIP 6.4.0+, with UAOject and UAProject categories.
+* Migration of Metamodel to AIP 6.4.0+, with UAObject and UAProject categories.
 * Migration of InstallScripts to AIP 8.3.x
 * Minimal tests
-* First Public release, for AIP 8.3.3+, CSS
+
 * IMPORTANT NOTICE : this release does not install correctly the quality model. A fix is a Work In Progress.   
 
 ## Version 1.2.1 Release Notes
