@@ -286,9 +286,13 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 ## Version 1.2.2 Release Notes
 * Still KO . An Assessment model can be obtained with a manual Import from central followed by 3 alert fixes.   
 
-## Version 1.2.3 Release Notes
+## Version 1.2.3 Release Notes (INTERNAL only)
 * Add missing DETAIL procedure for "NSDK: Static Text should be ST_%"  
 * Assessment model fixed: installation is now automatic.   
 * Add missing .ICO files for Enlighten - several types still missing, WIP...
 * Fix NSDKLanguagePattern.xml for xA3 character instead of £, cause UA analyzer error "Failed to parse xml file:  (invalid byte 'Â£' at position 1 of a 1-byte sequence - ....NSDKLanguagePattern.xml (line=1, col=1))"
+
+## Version 1.2.4 Release Notes
+* Fix (con't) NSDKLanguagePattern.xml for xA3 character instead of £, cause UA analyzer error "Failed to parse xml file:  (invalid byte 'Â£' at position 1 of a 1-byte sequence - ....NSDKLanguagePattern.xml (line=1, col=1))"
 * WIP - release coming soon... ETA in January 2023  
+
