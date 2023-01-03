@@ -290,4 +290,5 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 * Add missing DETAIL procedure for "NSDK: Static Text should be ST_%"  
 * Assessment model fixed: installation is now automatic.   
 * Add missing .ICO files for Enlighten - several types still missing, WIP...
-* WIP - release comin soon...  
+* Fix NSDKLanguagePattern.xml for xA3 character instead of £, cause UA analyzer error "Failed to parse xml file:  (invalid byte 'Â£' at position 1 of a 1-byte sequence - ....NSDKLanguagePattern.xml (line=1, col=1))"
+* WIP - release coming soon... ETA in January 2023  
