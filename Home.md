@@ -36,7 +36,8 @@ This extension provides all tools (extractor, processor, UA Profile, UI configur
 # CAST AIP versions compatibility
 
 Releases 1.0 to 1.1 are compatible with **AIP versions 6.0.0 to 6.3.x**    
-They are **_not compatible_** with AIP versions 6.4.0 and above.    
+They are **_not compatible_** with AIP versions 6.4.0 and above.   
+ 
 Release 1.2.0 and above are compatible with **all AIP versions from 8.3.3** and above.    
 
 <a name="SupportedDBMS"></a>
@@ -52,6 +53,7 @@ This extension is compatible with the following DBMS servers (hosting the Analys
 # Supported NS-DK versions
 | NS-DK Version              | Supported   | Comment             |
 | -------------------------- | ----------- |  ------------------ |
+| NS-DK 12.0                 | Likely*     |                     |
 | NS-DK 11.0                 | Likely*     |                     |
 | NS-DK 10.0                 | Likely*     |                     |
 | NS-DK 8.0                  | Likely*     |                     |
@@ -294,5 +296,5 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 
 ## Version 1.2.4 Release Notes
 * Fix (con't) NSDKLanguagePattern.xml for xA3 character instead of £, cause UA analyzer error "Failed to parse xml file:  (invalid byte 'Â£' at position 1 of a 1-byte sequence - ....NSDKLanguagePattern.xml (line=1, col=1))"
-* WIP - release coming soon... ETA in January 2023  
+* WIP : testing
 
