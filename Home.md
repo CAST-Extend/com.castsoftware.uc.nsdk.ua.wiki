@@ -297,5 +297,9 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 ## Version 1.2.4 Release Notes
 * Fix (con't) NSDKLanguagePattern.xml for xA3 character instead of £, cause UA analyzer error "Failed to parse xml file:  (invalid byte 'Â£' at position 1 of a 1-byte sequence - ....NSDKLanguagePattern.xml (line=1, col=1))"
 
-## Version 1.3.0 Release Notes (TOBE)
+## Version 1.2.5 Release Notes   
+* Fixed automatic installation of metric tree in MNGT.  the scope import was worked previously, but in CENTRAL only.    
+
+## Version 1.3.0 Release Notes (TOBE)   
+*  Plan for metric tree updates to fix Warnings related to missing parameters.   
 *  Plan for preprocessing automation... or a switch to other UC with id `com.castsoftware.uc.natsystem`. Stay tuned.
