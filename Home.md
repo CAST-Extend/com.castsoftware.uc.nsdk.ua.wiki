@@ -255,11 +255,12 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 # Limitations and potential enhancements
 
 - Preprocessor need Perl runtime env installation.   
-- Preprocessor is not automated (no launch.bat in \preproc folder, nor preproc.exe executable).   
-- limited quality model:  51 custom rules, including 14 for naming conventions.
+- Preprocessor is not automated (no launch.bat in \preproc folder, nor preproc.exe executable, nor SDK preproc).   
+- limited quality model:  51 custom rules, including 14 naming convention rules.
 - limited link detection : using legacy UA profile, this extension does not detect dynamic calls. For a sharper detection, switch to Nat System Analyzers (coveraging NS-DK and NatStar technologies). Unfortunatelly, this extension is not yet available on AIP above 7.0.22.   
 - Add Technical Size metrics, for each object type (like in the Nat System Analyzers extension). It would be computed and displayed in Health Dashboard. 
 - Potential issue in Number of successfull checks for all 14 Naming convention rules: total is localSiteCountTotal="NSDK_SCREEN_TOTAL", while detail is on child objects...See also email on this subsubject.  
+- Hard-coded prefixes in detail procedures for the 14 naming convention rules, like `AND T3.OBJECT_NAME NOT LIKE 'GB_%'`. A parameter could be desirable instead.   
 - ID ranges not aligned : `<metaModel file_level="client" file_no="800">`, so [2800000-2800999], while quality model range is `[7001000-7001100]`, techno_filter being `2800000`.       
 - COST model (COST_ConfigData.xml) not installed by default. Additional work required in InstallScripts\CastStorageService\COST folder.   Review NSDKScope (7000000 AND 7000999 is not correct).   
 
@@ -298,7 +299,11 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 * Fix (con't) NSDKLanguagePattern.xml for xA3 character instead of £, cause UA analyzer error "Failed to parse xml file:  (invalid byte 'Â£' at position 1 of a 1-byte sequence - ....NSDKLanguagePattern.xml (line=1, col=1))"
 
 ## Version 1.2.5 Release Notes   
-* Fixed automatic installation of metric tree in MNGT.  the scope import was worked previously, but in CENTRAL only.    
+* Fixed automatic installation of metric tree in MNGT.  the scope import was worked previously, but in CENTRAL only.
+* Installation in MNGT is now triggered, but it fails in XMLTODB : `[ERROR] XML Datatransfer error: XML data or another error occurred while reading file 'c:\programdata\cast\cast\extensions\com.castsoftware.uc.nsdk.ua.1.2.5\installscripts\common\adg\adgmetrics_nsdk125.xml': Could not convert '' to an integer..`   
+   
+## Version 1.2.6 Release Notes   
+* Fixin the metric tree for missing parameters.  
 
 ## Version 1.3.0 Release Notes (TOBE)   
 *  Plan for metric tree updates to fix Warnings related to missing parameters.   
