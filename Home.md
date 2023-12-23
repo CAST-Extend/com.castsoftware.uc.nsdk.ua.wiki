@@ -303,7 +303,8 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 * Installation in MNGT is now triggered, but it fails in XMLTODB : `[ERROR] XML Datatransfer error: XML data or another error occurred while reading file 'c:\programdata\cast\cast\extensions\com.castsoftware.uc.nsdk.ua.1.2.5\installscripts\common\adg\adgmetrics_nsdk125.xml': Could not convert '' to an integer..`   
    
 ## Version 1.2.6 Release Notes   
-* Fixin the metric tree for missing parameters.  
+* Fixed the metric tree for missing parameters. 
+* Installation on AIP 8.3.55 with ServMan is OK.   
 
 ## Version 1.3.0 Release Notes (TOBE)   
 *  Plan for metric tree updates to fix Warnings related to missing parameters.   
