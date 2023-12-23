@@ -306,6 +306,5 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 * Fixed the metric tree for missing parameters. 
 * Installation on AIP 8.3.55 with ServMan is OK.   
 
-## Version 1.3.0 Release Notes (TOBE)   
-*  Plan for metric tree updates to fix Warnings related to missing parameters.   
+## Version 1.3.0 Release Notes (next - TOBE)   
 *  Plan for preprocessing automation... or a switch to other UC with id `com.castsoftware.uc.natsystem`. Stay tuned.
