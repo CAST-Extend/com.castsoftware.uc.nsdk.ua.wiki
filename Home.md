@@ -309,5 +309,9 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 ## Version 1.2.7 Release Notes   
 * Fixed the metric 7001024 for erroneus value for attribute `localSiteCountViolations`, leading to ServMan Exit value 3008 and message `Could not convert '' to an integer..`   
 
+## Version 1.2.8 Release Notes   
+* Replace call to Nvl function by call to Coalesce.   The snapshot was failing because of this Oracle syntax.    
+* Cleaning in tooling folders.    
+
 ## Version 1.3.0 Release Notes (next - TOBE)   
 *  Plan for preprocessing automation... or a switch to other UC with id `com.castsoftware.uc.natsystem`. Stay tuned.
