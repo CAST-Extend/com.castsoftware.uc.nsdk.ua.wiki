@@ -310,7 +310,8 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 * Fixed the metric 7001024 for erroneus value for attribute `localSiteCountViolations`, leading to ServMan Exit value 3008 and message `Could not convert '' to an integer..`   
 
 ## Version 1.2.8 Release Notes   
-* Replace call to Nvl function by call to Coalesce.   The snapshot was failing because of this Oracle syntax.    
+* Replace call to Nvl function by call to Coalesce.   The snapshot was failing because of this Oracle syntax, with following message: 
+`Error: Child task on exception Error while executing Procedure ERROR: function nvl(integer, integer) does not exist Hint: No function matches the given name and argument types. You might need to add explicit type casts. Where: PL/pgSQL function nsdk_nclfunc_tec002(integer,integer,integer,integer) line 10 at SQL statement`
 * Cleaning in tooling folders.    
 
 ## Version 1.3.0 Release Notes (next - TOBE)   
