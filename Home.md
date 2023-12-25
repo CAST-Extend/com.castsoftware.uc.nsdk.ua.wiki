@@ -295,28 +295,33 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 * Add missing .ICO files for Enlighten - several types still missing, WIP...
 * Fix NSDKLanguagePattern.xml for xA3 character instead of £, cause UA analyzer error "Failed to parse xml file:  (invalid byte 'Â£' at position 1 of a 1-byte sequence - ....NSDKLanguagePattern.xml (line=1, col=1))"
 
-## Version 1.2.4 Release Notes
+## Version 1.2.4 Release Notes (INTERNAL only)
 * Fix (con't) NSDKLanguagePattern.xml for xA3 character instead of £, cause UA analyzer error "Failed to parse xml file:  (invalid byte 'Â£' at position 1 of a 1-byte sequence - ....NSDKLanguagePattern.xml (line=1, col=1))"
 
-## Version 1.2.5 Release Notes   
+## Version 1.2.5 Release Notes (INTERNAL only)  
 * Fixed automatic installation of metric tree in MNGT.  the scope import was worked previously, but in CENTRAL only.
 * Installation in MNGT is now triggered, but it fails in XMLTODB : `[ERROR] XML Datatransfer error: XML data or another error occurred while reading file 'c:\programdata\cast\cast\extensions\com.castsoftware.uc.nsdk.ua.1.2.5\installscripts\common\adg\adgmetrics_nsdk125.xml': Could not convert '' to an integer..`   
    
-## Version 1.2.6 Release Notes   
+## Version 1.2.6 Release Notes (INTERNAL only)  
 * Fixed the metric tree for missing parameters. 
 * Installation on AIP 8.3.55 with ServMan is OK.   
 
-## Version 1.2.7 Release Notes   
+## Version 1.2.7 Release Notes (INTERNAL only)  
 * Fixed the metric 7001024 for erroneus value for attribute `localSiteCountViolations`, leading to ServMan Exit value 3008 and message `Could not convert '' to an integer..`   
 
-## Version 1.2.8 Release Notes   
+## Version 1.2.8 Release Notes (INTERNAL only)  
 * Replace call to Nvl function by call to Coalesce.   The snapshot was failing because of this Oracle syntax, with following message: 
 `Error: Child task on exception Error while executing Procedure ERROR: function nvl(integer, integer) does not exist Hint: No function matches the given name and argument types. You might need to add explicit type casts. Where: PL/pgSQL function nsdk_nclfunc_tec002(integer,integer,integer,integer) line 10 at SQL statement`
 * Cleaning in tooling folders.   
 
-## Version 1.2.9 Release Notes (WIP)
+## Version 1.2.9 Release Notes
 * Replace call to Decode function by CASE structure.  The snapshot was failing because of this Oracle syntax, with following message:
 `Error: Child task on exception Error while executing Procedure ERROR: function decode(integer, integer, integer, integer) does not exist Hint: No function matches the given name and argument types. You might need to add explicit type casts. Where: PL/pgSQL function nsdk_nclsegment_doc002(integer,integer,integer,integer) line 20 at SQL statement   ` 
+Still KO for snapshot
+
+## Version 1.2.10 Release Notes
+* Fix same functions, missing parenthesis   
+* Snapshot OK.   
 
 ## Version 1.3.0 Release Notes (next - TOBE)   
 *  Plan for preprocessing automation... or a switch to other UC with id `com.castsoftware.uc.natsystem`. Stay tuned.
