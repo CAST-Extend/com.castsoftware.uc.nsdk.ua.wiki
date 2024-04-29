@@ -323,5 +323,8 @@ Still KO for snapshot
 * Fix same functions, missing parenthesis   
 * Snapshot OK.   
 
-## Version 1.3.0 Release Notes (next - TOBE)   
+## Version 1.3.0 Release Notes (WIP)   
+* Adding support for C/S links for SQL_EXEC and SQL_EXECSTR  
+
+## Version 1.4.0 Release Notes (next - TOBE)   
 *  Plan for preprocessing automation... or a switch to other UC with id `com.castsoftware.uc.natsystem`. Stay tuned.
