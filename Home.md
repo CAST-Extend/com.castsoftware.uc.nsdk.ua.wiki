@@ -323,8 +323,14 @@ Still KO for snapshot
 * Fix same functions, missing parenthesis   
 * Snapshot OK.   
 
-## Version 1.3.0 Release Notes (WIP april 2024)   
-* Adding support for C/S links for SQL_EXEC, SQL_EXECSTR and SQL_EXEC_LONGSTR     
+## Version 1.3.0 Release Notes  
+* Adding support for C/S links for SQL_EXEC, SQL_EXECSTR and SQL_EXEC_LONGSTR using esql tag in LanguagePattern
+* test KO  
+
+## Version 1.3.1 Release Notes  
+* Adding support for C/S links for SQL_EXEC using esql tag in LanguagePattern
+* test in progress       
 
 ## Version 1.4.0 Release Notes (Future)   
-*  Plan for preprocessing automation... or a switch to other UC with id `com.castsoftware.uc.natsystem`. Stay tuned.
+* Move to SQL Query new modelization : create NS-DK SQL Query objects from the SQL Query statements found in .ncl and .screen source files  
+* Plan for preprocessing automation... or a switch to other UC with id `com.castsoftware.uc.natsystem`. Stay tuned.
