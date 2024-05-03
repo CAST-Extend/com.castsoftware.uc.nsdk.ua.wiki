@@ -329,7 +329,11 @@ Still KO for snapshot
 
 ## Version 1.3.1 Release Notes  
 * Adding support for C/S links for SQL_EXEC using esql tag in LanguagePattern
-* test in progress       
+* tests in progress  
+
+## Version 1.3.2 Release Notes  
+* Tuning esql tags in LanguagePattern for better C/S links accuracy, defining more patterns   
+* Version planned after the 1.3.1 tests above   
 
 ## Version 1.4.0 Release Notes (Future)   
 * Move to SQL Query new modelization : create NS-DK SQL Query objects from the SQL Query statements found in .ncl and .screen source files  
