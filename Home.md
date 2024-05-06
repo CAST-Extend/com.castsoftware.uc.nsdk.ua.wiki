@@ -337,8 +337,9 @@ Still KO for snapshot
 * Version tested with success : many valid C/S links with Us, Ui, Uu, Ud and Call links from NSL Function and NS-DK Screen to DB objects      
 
 ## Version 1.3.3 Release Notes  
-* Tuning esql tags to capture lots of missing links for syntax 'SQL_EXEC	\\'   (the CRUD operation is not on the same line)
-* Tuning esql tags to capture few missing links for syntax 'SQL_EXEC EXEC'        (the call of stored procedure was also made directly with ps_xxx)   
+* Tuning esql tag to capture lots of missing links for syntax 'SQL_EXEC	\\'   (the CRUD operation is not on the same line)
+* Tuning esql tag to capture few missing links for syntax 'SQL_EXEC EXEC'        (the call of stored procedure was also made directly with ps_xxx)   
+* Tuning esql tag to capture few missing links for variables holding SQL requests : [[:space:]]*=[[:space:]]* instead of [[:space:]]+=[[:space:]]+
 * First release of default TCCsetup, defining NSDK_Screen as Transaction entry point   
 * Cooking...   
 
