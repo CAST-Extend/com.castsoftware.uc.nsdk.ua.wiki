@@ -334,7 +334,12 @@ Still KO for snapshot
 ## Version 1.3.2 Release Notes  
 * Tuning esql tags in LanguagePattern for better C/S links accuracy, defining more patterns   
 * Adding SQL_EXECSTR and SQL_EXEC_LONGSTR support  (with the specific variables' names)   
-* Version TO BE TESTED   
+* Version tested with success : many valid C/S links with Us, Ui, Uu, Ud and Call links from NSL Function and NS-DK Screen to DB objects      
+
+## Version 1.3.3 Release Notes  
+* Tuning esql tags to capture missing links for syntax 'SQL_EXEC	\'   (the CRUD operation is not on the same line)   
+* First release of default TCCsetup, defining NSDK_Screen as Transaction entry point   
+* Cooking...   
 
 ## Version 1.4.0 Release Notes (Future)   
 * Move to SQL Query new modelization : create NS-DK SQL Query objects from the SQL Query statements found in .ncl and .screen source files  
