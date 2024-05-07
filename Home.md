@@ -343,8 +343,8 @@ Still KO for snapshot
 * First release of default TCCsetup, defining NSDK_Screen as Transaction entry point   
 * Version tested with success : more C/S links than any previous release   
 
-## Version 1.3.4 Release Notes 
-* Tuning esql tag to capture lots of missing links for syntax SQL_EXEC not followed by empty line of 0 length, but blanks.   
+## Version 1.3.4 Release Notes (kept internal)  
+* Tuning esql tag to capture lots of missing links for syntax SQL_EXEC not followed by empty line of 0 length, but blanks before CrLf   
 * Tentative fix for the Warning 'Unable to find the object end for type 'NSDK_NCLFunction'' happening for the last (often empty) function   
 * TEST KO : Regression vs 1.3.3 : Fixed [WARNING] Unable to find the object end for type 'NSDK_NCLFunction', but issue moved to'NSDK_NCLProgram'  
 
@@ -354,4 +354,4 @@ Still KO for snapshot
 
 ## Version 1.4.0 Release Notes (Future)   
 * Move to SQL Query new modelization : create NS-DK SQL Query objects from the SQL Query statements found in .ncl and .screen source files  
-* Plan for preprocessing automation... or a switch to other UC with id `com.castsoftware.uc.natsystem`. Stay tuned.
+* Plan for preprocessing automation... or a switch to other UC with id `com.castsoftware.uc.natsystem` (after repair). Stay tuned.
