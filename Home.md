@@ -341,12 +341,16 @@ Still KO for snapshot
 * Tuning esql tag to capture few missing links for syntax 'SQL_EXEC EXEC'        (the call of stored procedure was also made directly with ps_xxx)   
 * Tuning esql tag to capture few missing links for variables holding SQL requests : [[:space:]]*=[[:space:]]* instead of [[:space:]]+=[[:space:]]+
 * First release of default TCCsetup, defining NSDK_Screen as Transaction entry point   
-* Version tested with success : more links   
+* Version tested with success : more C/S links than any previous release   
 
 ## Version 1.3.4 Release Notes 
 * Tuning esql tag to capture lots of missing links for syntax SQL_EXEC not followed by empty line of 0 length, but blanks.   
 * Tentative fix for the Warning 'Unable to find the object end for type 'NSDK_NCLFunction'' happening for the last (often empty) function   
-* TEST in progress...
+* TEST KO : Regression vs 1.3.3 : Fixed [WARNING] Unable to find the object end for type 'NSDK_NCLFunction', but issue moved to'NSDK_NCLProgram'  
+
+## Version 1.3.5 Release Notes (Cooking)
+* Objective : Fix now the [WARNING] Unable to find the object end for type 'NSDK_NCLProgram'  
+
 
 ## Version 1.4.0 Release Notes (Future)   
 * Move to SQL Query new modelization : create NS-DK SQL Query objects from the SQL Query statements found in .ncl and .screen source files  
