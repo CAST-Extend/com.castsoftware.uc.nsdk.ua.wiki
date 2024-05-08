@@ -348,9 +348,12 @@ Still KO for snapshot
 * Tentative fix for the Warning 'Unable to find the object end for type 'NSDK_NCLFunction'' happening for the last (often empty) function   
 * TEST KO : Regression vs 1.3.3 : Fixed [WARNING] Unable to find the object end for type 'NSDK_NCLFunction', but issue moved to'NSDK_NCLProgram'  
 
-## Version 1.3.5 Release Notes (Cooking)
+## Version 1.3.5 Release Notes (kept internal)
 * Objective : Fix now the [WARNING] Unable to find the object end for type 'NSDK_NCLProgram'  
+* TEST KO : Regression vs 1.3.3. Still investigating   
 
+## Version 1.3.6 Release Notes (Cooking)
+* Objective : Fix the regression in C/S links, regression introduced in last 2 releases   
 
 ## Version 1.4.0 Release Notes (Future)   
 * Move to SQL Query new modelization : create NS-DK SQL Query objects from the SQL Query statements found in .ncl and .screen source files  
