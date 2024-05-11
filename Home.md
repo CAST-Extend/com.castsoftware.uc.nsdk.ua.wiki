@@ -352,8 +352,14 @@ Still KO for snapshot
 * Objective : Fix now the [WARNING] Unable to find the object end for type 'NSDK_NCLProgram'  
 * TEST KO : Regression vs 1.3.3. Still investigating   
 
-## Version 1.3.6 Release Notes (Cooking)
-* Objective : Fix the regression in C/S links, regression introduced in last 2 releases   
+## Version 1.3.6 Release Notes  
+* Objective : Fix the regression in C/S links, regression introduced in last 2 releases ==> Partially done  
+* Some glitches can be fixed, however this seems the **best release ever** in term of **transaction identification** 
+
+## Version 1.3.7 Release Notes  (Cooking) 
+* Objective : Further enhance the regexp to avoid Warning such as: 
+** `[WARNING] unable to find end of ESQL section '\x18$'` and other ESQL termination patterns  
+** `[WARNING] Unable to find the object end for type 'NSDK_NCLProgram'`     
 
 ## Version 1.4.0 Release Notes (Future)   
 * Move to SQL Query new modelization : create NS-DK SQL Query objects from the SQL Query statements found in .ncl and .screen source files  
