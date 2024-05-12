@@ -356,11 +356,17 @@ Still KO for snapshot
 * Objective : Fix the regression in C/S links, regression introduced in last 2 releases ==> Partially done  
 * Some glitches can be fixed, however this seems the **best release ever** in term of **transaction identification** 
 
-## Version 1.3.7 Release Notes  (Cooking) 
-* Objective : Further enhance the regexp to avoid Warning such as: 
-** `[WARNING] unable to find end of ESQL section '\x18$'` and other ESQL termination patterns  
-** `[WARNING] Unable to find the object end for type 'NSDK_NCLProgram'`     
+## Version 1.3.7 Release Notes (kept internal)  
+* Tuning esql tag to capture missing link  
+* TESTS: This release is better than the previous ones   
 
+## Version 1.3.8 Release Notes  
+* Objective : Further enhance the regexp to the most impactful Warnings in UA analysis log     
+* `[WARNING] unable to find end of ESQL section '\x18$'` and other ESQL termination patterns  
+* `[WARNING] Unable to find the object end for type 'NSDK_NCLProgram'`   : now 0 occurence   
+* Fixed the detection of Function column   
+* TESTS: This release is better than the previous ones   
+  
 ## Version 1.4.0 Release Notes (Future)   
 * Move to SQL Query new modelization : create NS-DK SQL Query objects from the SQL Query statements found in .ncl and .screen source files  
 * Plan for preprocessing automation... or a switch to other UC with id `com.castsoftware.uc.natsystem` (after repair). Stay tuned.
