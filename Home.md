@@ -366,6 +366,11 @@ Still KO for snapshot
 * `[WARNING] Unable to find the object end for type 'NSDK_NCLProgram'`   : now 0 occurence   
 * Fixed the detection of Function column   
 * TESTS: This release is better than the previous ones   
+
+## Version 1.3.9 Release Notes  
+* Objective 1 : Install/enable the standard rule for Copy/Paste detection  
+* Objective 2 : Fix the rules computed by MAv2 : fixing the xxxCAstMetrics.xml file  
+* TESTS: in progress  
   
 ## Version 1.4.0 Release Notes (Future)   
 * Move to SQL Query new modelization : create NS-DK SQL Query objects from the SQL Query statements found in .ncl and .screen source files  
