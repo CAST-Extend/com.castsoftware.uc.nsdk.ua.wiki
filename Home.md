@@ -370,7 +370,27 @@ Still KO for snapshot
 ## Version 1.3.9 Release Notes  
 * Objective 1 : Install/enable the standard rule for Copy/Paste detection  
 * Objective 2 : Fix the rules computed by MAv2 : fixing the xxxCAstMetrics.xml file  
-* TESTS: in progress  
+* TESTS: no metrics   
+
+## Version 1.3.10 Release Notes  
+* Objective 2 : Fix the rules computed by MAv2 : fixing the xxxCAstMetrics.xml file  
+* TESTS: no metrics     
+
+## Version 1.3.11 Release Notes  
+* Objective 2 : Fix the rules computed by MAv2 : fixing the xxxCAstMetrics.xml file  
+* TESTS: no metrics   
+
+## Version 1.3.12 Release Notes  
+* Objective 2 : Fix the rules computed by MAv2 : fixing the xxxCAstMetrics.xml file  
+* TESTS: no metrics   
+
+## Version 1.3.13 Release Notes  
+* Objective 2 : Fix the rules computed by MAv2 : fixing the xxxCAstMetrics.xml file  
+* TESTS: KO, invalid xxxCAstMetrics.xml file 
+
+## Version 1.3.14 Release Notes   
+* Objective 2 : Fix the rules computed by MAv2 : fixing the xxxCAstMetrics.xml file 
+
   
 ## Version 1.4.0 Release Notes (Future)   
 * Move to SQL Query new modelization : create NS-DK SQL Query objects from the SQL Query statements found in .ncl and .screen source files  
