@@ -172,7 +172,7 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 | 2800010 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_Report.ICO" alt="NCL Report" width="32" height="32"> |  NSDK_Report |   |    
 | 2800011 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ReportBanner.ICO" alt="NCL Report Banner" width="32" height="32"> |  NSDK_ReportBanner |   |    
 | 2800012 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ReportBanner.ICO" alt="NCL Report Column" width="32" height="32"> |  NSDK_ReportColumn |   |  
-| 2800020 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_Screen.ICO" alt="NCL Screen" width="32" height="32"> |  NSDK_Screen | Yes   |   
+| 2800020 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_Screen.ICO" alt="NCL Screen" width="32" height="32"> |  NSDK_Screen | Yes, KO so far   |   
 | 2800021 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenEvents.ICO" alt="NCL Screen Events" width="32" height="32"> |  NSDK_ScreenEvents |   |    
 | 2800022 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenGroupBox.ICO" alt="NCL Screen GroupBox" width="32" height="32"> |  NSDK_ScreenGroupBox |   |    
 | 2800023 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenPushbutton.ICO" alt="NCL Screen Pushbutton" width="32" height="32"> |  NSDK_ScreenPushbutton |   |    
@@ -190,7 +190,7 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 | 2800035 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenHorizontalScrollBar.ICO" alt="NCL Screen Horizontal ScrollBar" width="32" height="32"> |  NSDK_ScreenHorizontalScrollBar |  |     
 | 2800040 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_GlobalVar.ICO" alt="NCL Global Variable" width="32" height="32"> |  NSDK_GlobalVar |  |   
 
-**Note**: the ESQL column depicts object types (artifacts) wher UA Engine perform searches for SQL statements, according to the configuration of the `esql` tag in LanguagPattern.   When found, the External link engine create Us, Ui, Uu, Ud and Call links to DB objects.   
+**Note**: the ESQL column depicts object types (artifacts) where UA Engine perform searches for SQL statements, according to the configuration of the `esql` tag in LanguagePattern XML file. When found, the External link engine creates Us, Ui, Uu, Ud and Call links to DB objects.   
 
 <a name="rules"></a>
 ## List of quality rules
