@@ -172,8 +172,8 @@ At least all rules on main object types, NSDK Programs, NSDK Functions, NSDK Seg
 | 2800010 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_Report.ICO" alt="NCL Report" width="32" height="32"> |  NSDK_Report |   |    
 | 2800011 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ReportBanner.ICO" alt="NCL Report Banner" width="32" height="32"> |  NSDK_ReportBanner |   |    
 | 2800012 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ReportBanner.ICO" alt="NCL Report Column" width="32" height="32"> |  NSDK_ReportColumn |   |  
-| 2800020 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_Screen.ICO" alt="NCL Screen" width="32" height="32"> |  NSDK_Screen | Yes, KO so far   |   
-| 2800021 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenEvents.ICO" alt="NCL Screen Events" width="32" height="32"> |  NSDK_ScreenEvents |   |    
+| 2800020 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_Screen.ICO" alt="NCL Screen" width="32" height="32"> |  NSDK_Screen | Yes |   
+| 2800021 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenEvents.ICO" alt="NCL Screen Events" width="32" height="32"> |  NSDK_ScreenEvents | Yes since 1.3.15  |    
 | 2800022 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenGroupBox.ICO" alt="NCL Screen GroupBox" width="32" height="32"> |  NSDK_ScreenGroupBox |   |    
 | 2800023 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenPushbutton.ICO" alt="NCL Screen Pushbutton" width="32" height="32"> |  NSDK_ScreenPushbutton |   |    
 | 2800024 | <img src="https://raw.githubusercontent.com/CAST-Extend/com.castsoftware.uc.nsdk.ua/main/NSDK_ScreenBitmap.ICO" alt="NCL Screen Bitmap" width="32" height="32"> |  NSDK_ScreenBitmap |  |     
@@ -393,6 +393,8 @@ Still KO for snapshot
 ## Version 1.3.14 Release Notes   
 * Objective 2 : Fix the rules computed by MAv2 : fixing the xxxCAstMetrics.xml file 
 
+## Version 1.3.15 Release Notes   
+* Added NSDK_ScreenEvents as ESQLsearchable. New C/S links will be created from this object typ (within .screen source files).   
   
 ## Version 1.4.0 Release Notes (Future)   
 * Move to SQL Query new modelization : create NS-DK SQL Query objects from the SQL Query statements found in .ncl and .screen source files  
