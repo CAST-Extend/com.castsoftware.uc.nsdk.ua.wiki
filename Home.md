@@ -394,7 +394,7 @@ Still KO for snapshot
 * Objective 2 : Fix the rules computed by MAv2 : fixing the xxxCAstMetrics.xml file 
 
 ## Version 1.3.15 Release Notes   
-* Added NSDK_ScreenEvents as ESQLsearchable. New C/S links will be created from this object typ (within .screen source files).   
+* Added NSDK_ScreenEvents as ESQLSearchable. New C/S links will be created from this object type (within .screen files).   
   
 ## Version 1.4.0 Release Notes (Future)   
 * Move to SQL Query new modelization : create NS-DK SQL Query objects from the SQL Query statements found in .ncl and .screen source files  
